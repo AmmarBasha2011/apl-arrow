@@ -1,0 +1,21 @@
+{
+  "name": "arrow",
+  "package": "arrow",
+  "version": "1.0.0",
+  "title": "مكتبة arrow — التواريخ والأوقات للغة APL",
+  "description": "تواريخ وأوقات بمناطقها الزمنية، تحويل وإضافة وتنسيق ووصف بشري.",
+  "entry": "arrow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arrow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arrow",
+    "arrow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arrow"
+}
